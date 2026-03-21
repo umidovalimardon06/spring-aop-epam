@@ -1,7 +1,14 @@
 package com.epam;
 
+import com.epam.config.ApplicationConfiguration;
+import com.epam.service.PointCutTest;
+import org.springframework.context.ApplicationContext;
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;
+
 public class Application {
     public static void main( String[] args ) {
-        System.out.println( "Hello World!" );
+        ApplicationContext context = new AnnotationConfigApplicationContext(ApplicationConfiguration.class);
+        PointCutTest bean = context.getBean(PointCutTest.class);
+        bean.exampleMethod();
     }
 }

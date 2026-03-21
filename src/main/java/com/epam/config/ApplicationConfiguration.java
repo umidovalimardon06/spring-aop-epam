@@ -10,12 +10,4 @@ import org.springframework.context.annotation.EnableAspectJAutoProxy;
 @EnableAspectJAutoProxy
 @ComponentScan(basePackages = "com.epam")
 public class ApplicationConfiguration {
-
-    @Bean
-    public SimpleAspect myAspect() {
-        SimpleAspect aspect = new SimpleAspect();
-        return aspect;
-    }
-
-
 }
